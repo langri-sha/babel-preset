@@ -154,14 +154,14 @@ project.addSubproject(
       entrypoint: 'src/index.js',
       deps: [
         '@babel/plugin-proposal-export-default-from@8.1.3',
-        '@babel/preset-env@8.0.7',
+        '@babel/preset-env@8.1.4',
         '@babel/preset-react@8.0.1',
         '@babel/preset-typescript@8.0.7',
         '@babel/register@8.1.2',
         '@emotion/babel-plugin@11.13.5',
       ],
       devDeps: [
-        '@babel/core@8.1.3',
+        '@babel/core@8.1.4',
         '@langri-sha/babel-test@workspace:*',
         '@langri-sha/tsconfig@3.0.0',
         '@types/node@24.19.4',
@@ -188,7 +188,7 @@ project.addSubproject(
       type: 'module',
       deps: ['monorepo-resolve@1.1.1', 'ramda@0.32.0'],
       devDeps: [
-        '@babel/core@8.1.3',
+        '@babel/core@8.1.4',
         '@langri-sha/tsconfig@3.0.0',
         '@types/node@24.19.4',
         '@types/ramda@0.32.0',
