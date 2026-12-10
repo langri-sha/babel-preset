@@ -95,7 +95,7 @@ const project = new Project({
 })
 
 project.package?.addField('private', true)
-project.package?.addField('packageManager', 'pnpm@12.27.0')
+project.package?.addField('packageManager', 'pnpm@12.28.0')
 
 const subproject = (project: Project) => {
   project.package?.addField('repository', {
