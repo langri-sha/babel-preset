@@ -161,7 +161,7 @@ project.addSubproject(
         '@emotion/babel-plugin@11.13.5',
       ],
       devDeps: [
-        '@babel/core@8.1.8',
+        '@babel/core@8.1.9',
         '@langri-sha/babel-test@workspace:*',
         '@langri-sha/tsconfig@3.0.0',
         '@types/node@24.19.5',
@@ -188,7 +188,7 @@ project.addSubproject(
       type: 'module',
       deps: ['monorepo-resolve@1.1.1', 'ramda@0.32.0'],
       devDeps: [
-        '@babel/core@8.1.8',
+        '@babel/core@8.1.9',
         '@langri-sha/tsconfig@3.0.0',
         '@types/node@24.19.5',
         '@types/ramda@0.32.0',
