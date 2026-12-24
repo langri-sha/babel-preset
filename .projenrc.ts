@@ -186,7 +186,7 @@ project.addSubproject(
       ...pkg,
       copyrightYear: '2024',
       type: 'module',
-      deps: ['monorepo-resolve@1.1.1', 'ramda@0.32.0'],
+      deps: ['monorepo-resolve@1.1.1', 'ramda@0.33.0'],
       devDeps: [
         '@babel/core@8.1.9',
         '@langri-sha/tsconfig@3.0.0',

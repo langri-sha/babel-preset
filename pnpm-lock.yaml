@@ -274,8 +274,8 @@ importers:
         specifier: 1.1.1
         version: 1.1.1
       ramda:
-        specifier: 0.32.0
-        version: 0.32.0
+        specifier: 0.33.0
+        version: 0.33.0
     devDependencies:
       '@babel/core':
         specifier: 8.1.9
@@ -3114,6 +3114,9 @@ packages:
 
   ramda@0.32.0:
     resolution: {integrity: sha512-GQWAHhxhxWBWA8oIBr1XahFVjQ9Fic6MK9ikijfd4TZHfE2+urfk+irVlR5VOn48uwMgM+loRRBJd6Yjsbc0zQ==}
+
+  ramda@0.33.0:
+    resolution: {integrity: sha512-WultcBY4h+p2kYkFL7Ls6aWvJQHbS7jgU7bAqoVZcw0wkt3UaYsnBTJGu4HCAi38h0Qn9g3zP3kor3YnqazanA==}
 
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
@@ -6658,6 +6661,8 @@ snapshots:
   quote-js-string@0.1.0: {}
 
   ramda@0.32.0: {}
+
+  ramda@0.33.0: {}
 
   react-is@16.13.1: {}
 
