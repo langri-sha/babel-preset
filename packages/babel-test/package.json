@@ -22,7 +22,7 @@
   "scripts": {},
   "dependencies": {
     "monorepo-resolve": "1.1.1",
-    "ramda": "0.32.0"
+    "ramda": "0.33.0"
   },
   "devDependencies": {
     "@babel/core": "8.1.9",
