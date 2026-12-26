@@ -22,14 +22,14 @@ const project = new Project({
     ...pkg,
     copyrightYear: '2021',
     homepage: 'https://github.com/langri-sha/babel-preset',
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     repository: 'langri-sha/babel-preset',
     type: 'module',
 
     devDeps: [
       '@langri-sha/projen-project@*',
       '@langri-sha/tsconfig@3.0.0',
-      '@types/node@24.19.5',
+      '@types/node@26.6.12',
     ],
   },
   beachball: {
@@ -164,7 +164,7 @@ project.addSubproject(
         '@babel/core@8.1.9',
         '@langri-sha/babel-test@workspace:*',
         '@langri-sha/tsconfig@3.0.0',
-        '@types/node@24.19.5',
+        '@types/node@26.6.12',
       ],
       peerDeps: ['@babel/core@^8.0.0'],
     },
@@ -190,7 +190,7 @@ project.addSubproject(
       devDeps: [
         '@babel/core@8.1.9',
         '@langri-sha/tsconfig@3.0.0',
-        '@types/node@24.19.5',
+        '@types/node@26.6.12',
         '@types/ramda@0.32.0',
       ],
       peerDeps: ['@babel/core@^8.0.0'],
