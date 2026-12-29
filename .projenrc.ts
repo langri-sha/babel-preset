@@ -22,7 +22,7 @@ const project = new Project({
     ...pkg,
     copyrightYear: '2021',
     homepage: 'https://github.com/langri-sha/babel-preset',
-    minNodeVersion: '26.15.0',
+    minNodeVersion: '26.15.1',
     repository: 'langri-sha/babel-preset',
     type: 'module',
 
